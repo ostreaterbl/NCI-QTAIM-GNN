@@ -1,6 +1,6 @@
 # QTAIM-GNN
 
-Code for the paper **"Chemically Motivated Machine Learning of Noncovalent Interactions Using QTAIM: Interpretability and Transferability"** (<journal, year, DOI>).
+Code for the paper **"Chemically Motivated Machine Learning of Noncovalent Interactions Using QTAIM: Interpretability and Transferability"** (https://doi.org/10.26434/chemrxiv.15013087/v1).
 
 Graph neural networks (SchNet and PaiNN) that predict, from the geometry of a molecular complex alone,
 the network of intermolecular bond paths, the QTAIM descriptors at the bond critical points
